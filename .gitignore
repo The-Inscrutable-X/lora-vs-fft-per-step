@@ -1,0 +1,7 @@
+outputs/
+logs/
+.env
+.venv/
+__pycache__/
+*.pyc
+wandb/

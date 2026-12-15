@@ -1,0 +1,17 @@
+[project]
+name = "sum2026"
+version = "0.1.0"
+description = "LoRA vs full fine-tuning compared one optimizer step at a time"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.13.0",
+    "datasets>=4.8.5",
+    "matplotlib>=3.10.9",
+    "peft>=0.19.1",
+    "python-dotenv>=1.2.2",
+    "seaborn>=0.13.2",
+    "torch==2.4.0",
+    "transformers>=4.51,<5",
+    "wandb>=0.27.0",
+]
